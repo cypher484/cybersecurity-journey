@@ -1,0 +1,8 @@
+# Nmap 7.98 scan initiated Thu Dec 31 17:24:58 2026 as: nmap -sT -p 8000 -oN tcp-8000-scan.txt 127.0.0.1
+Nmap scan report for localhost (127.0.0.1)
+Host is up (0.000061s latency).
+
+PORT     STATE SERVICE
+8000/tcp open  http-alt
+
+# Nmap done at Thu Dec 31 17:24:58 2026 -- 1 IP address (1 host up) scanned in 0.11 seconds
